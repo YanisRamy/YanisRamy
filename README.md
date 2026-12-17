@@ -2,42 +2,70 @@
 
 **Cloud DevOps Engineer (work-study) at Société Générale** and engineering student at **EPITA** (cybersecurity major).
 
-I design automated cloud infrastructure and build my projects in public. Always happy to chat about cloud, DevOps and security.
+I build cloud infrastructure, then I break it on purpose and measure what users would see. My recent projects run on real
+accounts, and their READMEs say what the tests do not prove.
 
-## 🔭 What I'm working on
-- GitOps platforms and Infrastructure as Code on Azure and AWS
-- Observability, resilience (Chaos Engineering) and CI/CD pipeline security
+<a href="https://github.com/YanisRamy/terraform-multicloud">
+  <img src="https://raw.githubusercontent.com/YanisRamy/terraform-multicloud/main/docs/screenshots/04-online-aws-down.png" width="720" alt="Live dashboard: AWS is down, Azure and OpenStack serve all the traffic, 0 failed requests">
+</a>
 
-## 🏅 Certifications
-- AWS Certified Cloud Practitioner
-- Microsoft Certified: Azure Fundamentals
+## ⭐ Featured projects
 
-## 🛠️ Tech Stack
+### [terraform-multicloud](https://github.com/YanisRamy/terraform-multicloud)
+One application on **AWS, Azure and OpenStack**, behind a failover gateway on Cloudflare Workers. 92 resources, all Terraform.
+- **48,000 requests at 100 per second while every AWS server was destroyed: 0 failed**
+- A load test made the system collapse (91% of requests failed). I found a retry storm, added a retry budget, and measured
+  again: 0 failed, median from 940 to 37 ms
+- Updated on the three clouds while serving traffic, without a single failed request
+
+### [aws-security-hardening](https://github.com/YanisRamy/aws-security-hardening)
+Terraform baseline for the **CIS AWS Foundations Benchmark v3.0**: CloudTrail, AWS Config rules, 15 alarms, KMS.
+- Deployed on a real account: the audit went from **4 failed controls to 0**
+- The real deployment found **2 defects** that every mocked test had missed
+
+### [azure-gitops-platform](https://github.com/YanisRamy/azure-gitops-platform)
+GitOps platform on Azure: Terraform, AKS, ArgoCD, Prometheus, Grafana, Loki and Chaos Mesh experiments.
+
+<details>
+<summary>Earlier projects</summary>
+
+| Project | Description |
+| --- | --- |
+| [aws-migration-toolkit](https://github.com/YanisRamy/aws-migration-toolkit) | Terraform modules to move an application from EC2 to ECS and EKS |
+| [AZURE-PYTHON-MONITOR](https://github.com/YanisRamy/AZURE-PYTHON-MONITOR) | Python script that scans Azure resources and asks a language model for a report |
+| [AZURE-TERRAFORM-PLATFORM](https://github.com/YanisRamy/AZURE-TERRAFORM-PLATFORM) | Terraform modules for AKS, with ArgoCD and Grafana |
+| [THREE-TIER-AKS-DEVOPS](https://github.com/YanisRamy/THREE-TIER-AKS-DEVOPS) | Three-tier web app on AKS with Terraform and CI/CD |
+| [Two-Tier-Flask-App-DevOps](https://github.com/YanisRamy/Two-Tier-Flask-App-DevOps) | Jenkins and Docker pipeline for a Flask and MySQL app on EC2 |
+
+</details>
+
+## 🛠️ Tech stack
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat&logo=openstack&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## 🚀 Projects
-| Project | Description |
-|---|---|
-| [azure-gitops-platform](https://github.com/YanisRamy/azure-gitops-platform) | Production-grade GitOps platform on Azure: Terraform, AKS, ArgoCD, Prometheus, Grafana, Loki, GitHub Actions, Chaos Mesh |
-| [aws-migration-toolkit](https://github.com/YanisRamy/aws-migration-toolkit) | AWS migration tooling built with Terraform |
-| [AZURE-TERRAFORM-PLATFORM](https://github.com/YanisRamy/AZURE-TERRAFORM-PLATFORM) | Azure infrastructure with Terraform modules, ArgoCD GitOps and Prometheus/Grafana monitoring on AKS |
-| [AZURE-PYTHON-MONITOR](https://github.com/YanisRamy/AZURE-PYTHON-MONITOR) | Python script that monitors Azure resources and generates AI-powered reports |
-| [THREE-TIER-AKS-DEVOPS](https://github.com/YanisRamy/THREE-TIER-AKS-DEVOPS) | Three-tier web app on AKS with Terraform and CI/CD |
-| [Two-Tier-Flask-App-DevOps](https://github.com/YanisRamy/Two-Tier-Flask-App-DevOps) | Jenkins + Docker CI/CD pipeline for a Flask/MySQL app on AWS EC2 |
+## 🏅 Certifications
+
+- AWS Certified Cloud Practitioner
+- Microsoft Certified: Azure Fundamentals
+- In preparation: HashiCorp Terraform Associate
 
 ## 📫 Get in touch
+
 - 💼 [LinkedIn](https://www.linkedin.com/in/yanis-ramy-oulad-daoud-36940a1bb)
 - ✉️ yanisramy4@gmail.com
 
 ## ⚡ Fun fact
+
 I speak French and English, and I've worked in Budapest.
