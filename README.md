@@ -32,9 +32,9 @@ GitOps platform on Azure: Terraform, AKS, ArgoCD, Prometheus, Grafana, Loki and 
 | Project | Description |
 | --- | --- |
 | [aws-migration-toolkit](https://github.com/YanisRamy/aws-migration-toolkit) | Terraform modules to move an application from EC2 to ECS and EKS |
-| [AZURE-PYTHON-MONITOR](https://github.com/YanisRamy/AZURE-PYTHON-MONITOR) | Python script that scans Azure resources and asks a language model for a report |
-| [AZURE-TERRAFORM-PLATFORM](https://github.com/YanisRamy/AZURE-TERRAFORM-PLATFORM) | Terraform modules for AKS, with ArgoCD and Grafana |
-| [THREE-TIER-AKS-DEVOPS](https://github.com/YanisRamy/THREE-TIER-AKS-DEVOPS) | Three-tier web app on AKS with Terraform and CI/CD |
+| [azure-resource-monitor](https://github.com/YanisRamy/azure-resource-monitor) | Python script that scans Azure resources and asks a language model for a report |
+| [azure-terraform-platform](https://github.com/YanisRamy/azure-terraform-platform) | Terraform modules for AKS, with ArgoCD and Grafana (archived) |
+| [three-tier-aks-devops](https://github.com/YanisRamy/three-tier-aks-devops) | Three-tier web app on AKS with Terraform and CI/CD (archived) |
 
 </details>
 
