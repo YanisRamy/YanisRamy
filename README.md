@@ -35,7 +35,6 @@ GitOps platform on Azure: Terraform, AKS, ArgoCD, Prometheus, Grafana, Loki and 
 | [AZURE-PYTHON-MONITOR](https://github.com/YanisRamy/AZURE-PYTHON-MONITOR) | Python script that scans Azure resources and asks a language model for a report |
 | [AZURE-TERRAFORM-PLATFORM](https://github.com/YanisRamy/AZURE-TERRAFORM-PLATFORM) | Terraform modules for AKS, with ArgoCD and Grafana |
 | [THREE-TIER-AKS-DEVOPS](https://github.com/YanisRamy/THREE-TIER-AKS-DEVOPS) | Three-tier web app on AKS with Terraform and CI/CD |
-| [Two-Tier-Flask-App-DevOps](https://github.com/YanisRamy/Two-Tier-Flask-App-DevOps) | Jenkins and Docker pipeline for a Flask and MySQL app on EC2 |
 
 </details>
 
