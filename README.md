@@ -18,6 +18,14 @@ One application on **AWS, Azure and OpenStack**, behind a failover gateway on Cl
   again: 0 failed, median from 940 to 37 ms
 - Updated on the three clouds while serving traffic, without a single failed request
 
+### [k8s-security-hardening](https://github.com/YanisRamy/k8s-security-hardening)
+Kubernetes secured in depth — **Kyverno** admission policies, **cosign** image signing, NetworkPolicies, least-privilege
+RBAC and **Falco** — measured layer by layer on a real AKS cluster.
+- **13 malicious pods: default Kubernetes let all 13 in; with these policies, 13 / 13 blocked**, for +20 ms per admission
+- The built-in Pod Security Admission alone stopped only 7: the measurement shows exactly which 6 attacks it misses
+- 5 dangerous network paths closed; a shell in a running pod detected by Falco **2 ms** after the system call
+- The live test caught 2 defects all 24 offline tests had missed, including a signing policy that refused every image
+
 ### [aws-security-hardening](https://github.com/YanisRamy/aws-security-hardening)
 Terraform baseline for the **CIS AWS Foundations Benchmark v3.0**: CloudTrail, AWS Config rules, 15 alarms, KMS.
 - Deployed on a real account: the audit went from **4 failed controls to 0**
